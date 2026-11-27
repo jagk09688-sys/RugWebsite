@@ -4,132 +4,219 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Royal Loom | Bespoke Rugs & Luxury Interiors</title>
-    <meta name="description" content="Elevate your home with best items — browse rugs and tables, customize your order, and checkout securely." />
+    <meta
+      name="description"
+      content="Handcrafted, made-to-order rugs and interior pieces. Choose your size, colour and material, request a custom design, and check out securely."
+    />
+    <meta name="theme-color" content="#4a2f26" />
+    <meta property="og:title" content="Royal Loom | Bespoke Rugs & Luxury Interiors" />
+    <meta property="og:description" content="Handcrafted, made-to-order rugs designed around your space." />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1600166898405-da9535204843?auto=format&fit=crop&w=1200&h=630&q=80"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23a9673b'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' text-anchor='middle' fill='white'%3ERL%3C/text%3E%3C/svg%3E"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="hero">
-      <nav class="nav container">
-        <a href="#" class="brand">
-          <span class="logo-mark">RL</span>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main">
+        <a href="#top" class="brand" aria-label="Royal Loom home">
+          <span class="logo-mark" aria-hidden="true">RL</span>
           <span class="brand-text">Royal Loom</span>
         </a>
         <div class="nav-links">
-          <a href="#products">Rugs</a>
-          <a href="#customize">Custom Order</a>
-          <a href="#cart">Cart <span id="cart-count" class="badge">0</span></a>
+          <a href="#products">Shop</a>
+          <a href="#process">How it works</a>
+          <a href="#customize">Custom order</a>
+          <a href="#cart" class="cart-link" aria-label="Cart">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            Cart <span id="cart-count" class="badge">0</span>
+          </a>
+          <!-- Only shown when the page is opened with ?admin in the URL -->
+          <button id="view-toggle" type="button" class="btn btn-ghost btn-sm" hidden>Admin view</button>
         </div>
-        <button id="view-toggle" class="btn btn-secondary" style="margin-left:12px">Public view</button>
       </nav>
-
-      <div class="hero-content container">
-        <div>
-          <p class="eyebrow">Luxury custom rugs • handcrafted design</p>
-          <h1>Bespoke rugs crafted to elevate your home beautifully</h1>
-          <p class="hero-text">
-            Create one-of-a-kind rugs and premium interior pieces with your choice of size, color, texture, and finish—designed for refined living spaces and thoughtful, lasting details.
-          </p>
-          <div class="hero-actions">
-            <a href="#products" class="btn btn-primary">Browse rugs</a>
-            <a href="#customize" class="btn btn-secondary">Start custom order</a>
-          </div>
-        </div>
-
-        <div class="hero-card">
-          <div class="hero-card-top">
-            <span class="chip">New arrivals</span>
-            <span class="chip alt">Made to order</span>
-          </div>
-          <h3>Custom rug + table bundles</h3>
-          <p>Choose colors, sizes, finishes, and delivery preferences in one seamless experience.</p>
-          <ul>
-            <li>Premium handwoven craftsmanship</li>
-            <li>Flexible custom dimensions</li>
-            <li>Fast consultation & delivery</li>
-          </ul>
-        </div>
-      </div>
     </header>
 
-    <main>
+    <section class="hero" id="top">
+      <div class="hero-content container">
+        <div class="hero-copy">
+          <p class="eyebrow">Handcrafted • Made to order</p>
+          <h1>Rugs woven around the way you live.</h1>
+          <p class="hero-text">
+            Choose your size, palette, texture and finish. Each piece is made to order for your room and built to last for years.
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">Browse the collection</a>
+            <a href="#customize" class="btn btn-secondary">Start a custom design</a>
+          </div>
+          <ul class="hero-stats" aria-label="Why Royal Loom">
+            <li><strong>100%</strong><span>Hand-finished</span></li>
+            <li><strong>Any size</strong><span>Custom dimensions</span></li>
+            <li><strong>Free</strong><span>Design consultation</span></li>
+          </ul>
+        </div>
+
+        <figure class="hero-visual">
+          <img
+            src="https://images.unsplash.com/photo-1600166898405-da9535204843?auto=format&fit=crop&w=900&h=1100&q=80"
+            alt="A cream and gold Persian-style rug, partially rolled, showing fringed edges and fine detail"
+            width="900"
+            height="1100"
+            fetchpriority="high"
+          />
+          <figcaption class="hero-card">
+            <span class="chip">New arrivals</span>
+            <strong>Custom rug + table bundles</strong>
+            <span>Plan a whole room in one order.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Our promise">
+      <ul class="container benefits-grid">
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.4l-4.8 2.5.9-5.4L4.2 7.7l5.4-.8Z"/></svg>
+          <div><strong>Premium materials</strong><span>Wool, silk and natural fibres</span></div>
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          <div><strong>Made to measure</strong><span>Sized exactly for your room</span></div>
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          <div><strong>Careful delivery</strong><span>Tracked and insured</span></div>
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <div><strong>Secure checkout</strong><span>Payments handled by PayPal</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <main id="main">
       <section id="products" class="container section">
         <div class="section-heading">
           <div>
-            <p class="eyebrow">Featured pieces</p>
-            <h2>Signature custom rugs</h2>
+            <p class="eyebrow">The collection</p>
+            <h2>Signature pieces</h2>
           </div>
-          <p>Choose from premium designs, then customize size, texture, and color to match your home.</p>
+          <p>Choose a design, then customise the size, texture and colour to suit your home.</p>
         </div>
 
         <div class="products-toolbar">
           <div class="search-wrap">
-            <label for="product-search" class="sr-only">Search rugs</label>
-            <input id="product-search" type="search" placeholder="Search rugs, colors, or styles" />
+            <label for="product-search" class="sr-only">Search the collection</label>
+            <svg aria-hidden="true" class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="product-search" type="search" placeholder="Search rugs, colours or styles" autocomplete="off" />
           </div>
-          <div class="filter-group" aria-label="Catalog filters">
-            <button type="button" class="filter-btn active" data-filter="all">All</button>
-            <button type="button" class="filter-btn" data-filter="Rug">Rugs</button>
-            <button type="button" class="filter-btn" data-filter="Table">Tables</button>
+          <div class="filter-group" role="group" aria-label="Filter by category">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="Rug" aria-pressed="false">Rugs</button>
+            <button type="button" class="filter-btn" data-filter="Table" aria-pressed="false">Tables</button>
           </div>
         </div>
 
-        <div id="products-summary" class="products-summary">Showing available pieces</div>
+        <p id="products-summary" class="products-summary" aria-live="polite">Loading the collection…</p>
         <div id="rugs-grid" class="products-grid"></div>
       </section>
 
-      <section id="admin" class="section container">
+      <section id="admin" class="section container" hidden>
         <div class="section-heading">
           <div>
             <p class="eyebrow">Admin</p>
-            <h2>Add a product (use this to upload your table images)</h2>
+            <h2>Add a product</h2>
           </div>
-          <p class="muted">Upload a photo, add a title, price and description — the product will appear in the storefront.</p>
+          <p class="muted">
+            Upload a photo and add a title, price and description. Note: products added here are saved in <em>this browser only</em>. Visitors won't see them until they're added to <code>script.js</code>.
+          </p>
         </div>
 
-        <div class="card form-card">
-          <form id="admin-form">
-            <div class="field-group">
-              <label for="admin-image">Product image</label>
-              <input id="admin-image" name="image" type="file" accept="image/*" required />
-            </div>
-            <div class="field-group">
-              <label for="admin-name">Product name</label>
-              <input id="admin-name" name="name" placeholder="My Pink Wagon Table" required />
-            </div>
-            <div class="field-group">
-              <label for="admin-category">Category</label>
-              <select id="admin-category" name="category">
-                <option>Rug</option>
-              </select>
-            </div>
-            <div class="field-group">
-              <label for="admin-price">Price (USD)</label>
-              <input id="admin-price" name="price" type="number" min="0" placeholder="1500" required />
-            </div>
-            <div class="field-group">
-              <label for="admin-desc">Description</label>
-              <textarea id="admin-desc" name="description" rows="3" placeholder="Short description"></textarea>
-            </div>
-            <div style="display:flex;gap:.6rem;">
-              <button type="submit" class="btn btn-primary">Add product</button>
-              <button type="button" id="admin-reset" class="btn btn-secondary">Reset</button>
-              <button type="button" id="admin-clean" class="btn btn-secondary">Keep only uploaded products</button>
-            </div>
-          </form>
-          <p id="admin-message" class="message" aria-live="polite"></p>
-        </div>
+        <div class="admin-grid">
+          <div class="card form-card">
+            <form id="admin-form">
+              <div class="field-group">
+                <label for="admin-image">Product image</label>
+                <input id="admin-image" name="image" type="file" accept="image/*" required />
+              </div>
+              <div class="field-row">
+                <div class="field-group">
+                  <label for="admin-name">Product name</label>
+                  <input id="admin-name" name="name" placeholder="Walnut Coffee Table" required />
+                </div>
+                <div class="field-group">
+                  <label for="admin-category">Category</label>
+                  <select id="admin-category" name="category">
+                    <option value="Rug">Rug</option>
+                    <option value="Table">Table</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field-group">
+                <label for="admin-price">Price (<span class="currency-code">USD</span>)</label>
+                <input id="admin-price" name="price" type="number" min="0" step="1" placeholder="1500" required />
+              </div>
+              <div class="field-group">
+                <label for="admin-desc">Description</label>
+                <textarea id="admin-desc" name="description" rows="3" placeholder="Short description"></textarea>
+              </div>
+              <div class="button-row">
+                <button type="submit" class="btn btn-primary">Add product</button>
+                <button type="button" id="admin-reset" class="btn btn-secondary">Reset</button>
+                <button type="button" id="admin-clean" class="btn btn-ghost">Keep only uploaded products</button>
+              </div>
+            </form>
+            <p id="admin-message" class="message" aria-live="polite"></p>
+          </div>
 
-        <div class="card form-card" style="margin-top:1rem;">
-          <h3>Admin products</h3>
-          <p class="muted">New uploads are private by default. Use the controls to publish them when ready.</p>
-          <div id="admin-products" style="display:grid;gap:.6rem;margin-top:.6rem;"></div>
+          <div class="card form-card">
+            <h3>All products</h3>
+            <p class="muted">New uploads are private by default. Publish them when they're ready.</p>
+            <div id="admin-products" class="admin-products"></div>
+          </div>
         </div>
+      </section>
+
+      <section id="process" class="section process-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">How it works</p>
+              <h2>From idea to your floor</h2>
+            </div>
+            <p>A simple, guided process with a real person at every step.</p>
+          </div>
+          <ol class="steps">
+            <li>
+              <span class="step-num">1</span>
+              <h3>Choose or describe</h3>
+              <p>Pick a piece from the collection or tell us about your room, palette and style.</p>
+            </li>
+            <li>
+              <span class="step-num">2</span>
+              <h3>Refine with a designer</h3>
+              <p>We confirm dimensions, materials and colour samples with you before anything is made.</p>
+            </li>
+            <li>
+              <span class="step-num">3</span>
+              <h3>Crafted &amp; delivered</h3>
+              <p>Your piece is made to order, carefully finished and delivered to your door.</p>
+            </li>
+          </ol>
         </div>
       </section>
 
@@ -139,33 +226,47 @@
             <p class="eyebrow">Custom design request</p>
             <h2>Tell us how you want it made.</h2>
             <p>
-              Share your preferred size, palette, material, and room details. We will turn your idea into a tailored product request.
+              Share your preferred size, palette, material and room details. A designer will get back to you with options and a quote, free and with no obligation.
             </p>
+            <ul class="check-list">
+              <li>Free consultation and quote</li>
+              <li>Colour and material samples available</li>
+              <li>No payment until you approve the design</li>
+            </ul>
           </div>
 
           <form id="customize-form" class="card form-card">
-            <div class="field-group">
-              <label for="customer-name">Full name</label>
-              <input id="customer-name" name="customerName" placeholder="Amina Yusuf" required />
+            <div class="field-row">
+              <div class="field-group">
+                <label for="customer-name">Full name</label>
+                <input id="customer-name" name="customerName" autocomplete="name" placeholder="Amina Yusuf" required />
+              </div>
+              <div class="field-group">
+                <label for="customer-email">Email</label>
+                <input id="customer-email" name="customerEmail" type="email" autocomplete="email" placeholder="you@example.com" required />
+              </div>
             </div>
-            <div class="field-group">
-              <label for="customer-email">Email</label>
-              <input id="customer-email" name="customerEmail" type="email" placeholder="you@example.com" required />
-            </div>
-            <div class="field-group">
-              <label for="project-type">Project type</label>
-              <select id="project-type" name="projectType" required>
-                <option value="">Select one</option>
-                <option value="Rug">Custom rug</option>
-                <option value="Table">Custom table</option>
-                <option value="Bundle">Rug + table bundle</option>
-              </select>
+            <div class="field-row">
+              <div class="field-group">
+                <label for="project-type">Project type</label>
+                <select id="project-type" name="projectType" required>
+                  <option value="">Select one</option>
+                  <option value="Rug">Custom rug</option>
+                  <option value="Table">Custom table</option>
+                  <option value="Bundle">Rug + table bundle</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="custom-size">Approximate size <span class="optional">(optional)</span></label>
+                <input id="custom-size" name="size" placeholder="e.g. 8 x 10 ft" />
+              </div>
             </div>
             <div class="field-group">
               <label for="design-notes">Design notes</label>
-              <textarea id="design-notes" name="designNotes" rows="4" placeholder="Desired dimensions, colors, material, room, and style details..."></textarea>
+              <textarea id="design-notes" name="designNotes" rows="4" placeholder="Colours, materials, room and style details…"></textarea>
             </div>
             <button type="submit" class="btn btn-primary wide">Add custom request to cart</button>
+            <p class="form-hint">Custom requests are free. We'll send you a quote before you pay anything.</p>
           </form>
         </div>
       </section>
@@ -176,7 +277,7 @@
             <p class="eyebrow">Your selection</p>
             <h2>Review your cart</h2>
           </div>
-          <p>Everything you selected is ready for checkout.</p>
+          <p>Check your items, then complete checkout.</p>
         </div>
 
         <div class="cart-layout">
@@ -184,70 +285,101 @@
 
           <div class="card checkout-card">
             <h3>Checkout</h3>
-            <form id="checkout-form">
+            <form id="checkout-form" novalidate>
               <div class="field-group">
                 <label for="delivery-name">Recipient name</label>
-                <input id="delivery-name" name="deliveryName" required />
+                <input id="delivery-name" name="deliveryName" autocomplete="name" required />
               </div>
               <div class="field-group">
-                <label for="delivery-address">Address</label>
-                <input id="delivery-address" name="deliveryAddress" required />
+                <label for="delivery-email">Email</label>
+                <input id="delivery-email" name="deliveryEmail" type="email" autocomplete="email" required />
               </div>
               <div class="field-group">
-                <label for="payment-method">Payment gateway</label>
+                <label for="delivery-phone">Phone <span class="optional">(optional)</span></label>
+                <input id="delivery-phone" name="deliveryPhone" type="tel" autocomplete="tel" />
+              </div>
+              <div class="field-group">
+                <label for="delivery-address">Delivery address</label>
+                <textarea id="delivery-address" name="deliveryAddress" rows="2" autocomplete="street-address" required></textarea>
+              </div>
+              <div class="field-group">
+                <label for="payment-method">Payment method</label>
                 <select id="payment-method" name="paymentMethod" required>
                   <option value="">Choose a method</option>
-                  <option value="Card">Credit / Debit Card</option>
+                  <option value="Card">Credit / debit card (via PayPal)</option>
                   <option value="PayPal">PayPal</option>
-                  <option value="Bank">Bank Transfer</option>
-                  <option value="Cash">Cash on Delivery</option>
+                  <option value="Bank">Bank transfer</option>
+                  <option value="Cash">Pay on delivery</option>
                 </select>
               </div>
-              <div class="field-group" id="card-number-group">
-                <label for="card-number">Card number</label>
-                <input id="card-number" name="cardNumber" inputmode="numeric" placeholder="4242 4242 4242 4242" />
-              </div>
-              <div class="field-group" id="card-expiry-group">
-                <label for="card-expiry">Expiry</label>
-                <input id="card-expiry" name="cardExpiry" placeholder="MM/YY" />
-              </div>
+              <p id="payment-hint" class="form-hint" hidden></p>
               <button type="submit" id="place-order-button" class="btn btn-primary wide">Place order</button>
             </form>
-            <div id="paypal-button-container" style="margin-top:1rem;"></div>
-            <p id="checkout-message" class="message" aria-live="polite"></p>
+            <div id="paypal-button-container" class="paypal-container" hidden></div>
+            <p id="checkout-message" class="message" role="status" aria-live="polite"></p>
           </div>
         </div>
       </section>
     </main>
 
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a href="#top" class="brand">
+            <span class="logo-mark" aria-hidden="true">RL</span>
+            <span class="brand-text">Royal Loom</span>
+          </a>
+          <p class="footer-tagline">Bespoke rugs and interior pieces, handcrafted to order.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h4>Shop</h4>
+          <a href="#products">Collection</a>
+          <a href="#customize">Custom order</a>
+          <a href="#cart">Cart</a>
+        </nav>
+        <div>
+          <h4>Help</h4>
+          <a href="#process">How it works</a>
+          <a href="#customize">Request a quote</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="year"></span> Royal Loom. All rights reserved.</span>
+      </div>
+    </footer>
+
     <div id="modal" class="modal hidden" aria-hidden="true">
-      <div class="modal-content card">
-        <button type="button" id="close-modal" class="close-btn" aria-label="Close customization form">×</button>
-        <h3>Customize your selection</h3>
+      <div class="modal-content card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button type="button" id="close-modal" class="close-btn" aria-label="Close customisation form">×</button>
+        <p class="eyebrow" id="modal-product-name"></p>
+        <h3 id="modal-title">Customise your selection</h3>
         <form id="modal-form">
           <input type="hidden" id="selected-product-id" />
           <div class="field-group">
             <label for="modal-size">Preferred size</label>
-            <input id="modal-size" name="size" placeholder="e.g. 8x10 ft" required />
+            <input id="modal-size" name="size" placeholder="e.g. 8 x 10 ft" required />
           </div>
           <div class="field-group">
-            <label for="modal-color">Preferred color</label>
-            <input id="modal-color" name="color" placeholder="Terracotta, Ivory, Walnut..." required />
+            <label for="modal-color">Preferred colour</label>
+            <input id="modal-color" name="color" placeholder="Terracotta, ivory, walnut…" required />
           </div>
           <div class="field-group">
             <label for="modal-material">Material / finish</label>
-            <input id="modal-material" name="material" placeholder="Silk, wool, lacquered oak..." required />
+            <input id="modal-material" name="material" placeholder="Silk, wool, lacquered oak…" required />
           </div>
           <div class="field-group">
-            <label for="modal-notes">Extra notes</label>
-            <textarea id="modal-notes" name="notes" rows="4" placeholder="Add any important details..."></textarea>
+            <label for="modal-notes">Extra notes <span class="optional">(optional)</span></label>
+            <textarea id="modal-notes" name="notes" rows="3" placeholder="Anything else we should know…"></textarea>
           </div>
-          <button type="submit" class="btn btn-primary wide">Add customized item</button>
+          <button type="submit" class="btn btn-primary wide">Add customised item</button>
         </form>
       </div>
     </div>
 
-    <script src="https://www.paypal.com/sdk/js?client-id=sb&currency=USD"></script>
-    <script src="script.js"></script>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- client-id=sb is PayPal's SANDBOX (test) mode. Replace with your live client ID before taking real payments. -->
+    <script src="https://www.paypal.com/sdk/js?client-id=sb&currency=USD" defer></script>
+    <script src="script.js" defer></script>
   </body>
 </html>
